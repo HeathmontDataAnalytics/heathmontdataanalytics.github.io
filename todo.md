@@ -9,17 +9,18 @@ Unfinished pages and sections, roughly ordered from least to most complete.
 - [x] Add "Security in the Study Design" section (Unit 4 Outcome 2 key knowledge/skills)
 - [ ] Expand Key Concepts into full sections: threats (internal/external, accidental/deliberate), security controls, encryption, backup and archiving, access management
 - [ ] Cover the AI-to-protect-data trend (currently only listed on the Machine Learning page)
-- [ ] Add data breach case studies (supports the Unit 4 SAC) — can cross-link Medibank article from Legal & Ethical page
+- [x] Add data breach case studies (supports the Unit 4 SAC) — can cross-link Medibank article from Legal & Ethical page
 - [ ] Expand the two one-line example exercises; add topic questions
 - [ ] Add content on goals and objectives of medium and large organisations, and the importance of data security (operations, financial/reputational loss, legal compliance)
 - [ ] Add content on types of threats (accidental, deliberate, events-based) and consequences of diminished data integrity
-- [ ] Add content on the CIA criteria (confidentiality, integrity, availability) for evaluating security strategies
+- [x] Add content on the CIA criteria (confidentiality, integrity, availability) for evaluating security strategies
 - [ ] Add content on cryptography: ciphers, symmetric/asymmetric keys, hashing
 - [ ] Add content on disaster recovery plans (evacuation, backing up, restoration, communication, testing)
 - [ ] Add content on implementing data security (Unit 4 Outcome 1): security controls, implementation plan, checklist
 
 ### Data Collection Methods (`topics/data-collection.md`)
 
+- [ ] Add topic image ("Data Collection in the Study Design" section done)
 - [x] Expand "Observations" (only one sentence) and add other methods if relevant (e.g. sensors, experiments)
 - [x] Add advantages/disadvantages of each primary method
 - [x] Add Learning Resources and topic questions
@@ -37,10 +38,10 @@ Study design section and PSM analysis specifications are in place; no explanator
 - [ ] Explain functional requirements (what the solution should do: inputs, outputs, functions including data manipulation and validation) with data visualisation examples
 - [ ] Explain non-functional requirements (usability, reliability, portability, robustness, maintainability) with examples
 - [ ] Explain constraints (economic, technical, social, legal, usability) with examples
-- [ ] Explain scope (what will and will not be addressed by the solution)
+- [x] Explain scope (what will and will not be addressed by the solution)
 - [ ] Add a section on interpreting teacher-provided requirements and designs (Unit 3 Outcome 1 SAC)
 - [ ] Add a section on including the data needed to address the research question in the requirements (Unit 3 Outcome 2 SAT)
-- [ ] Add a section on methods for collecting data to determine requirements (questions, follow-up questions, critically analysing sources) — link to Data Collection page
+- [x] Add a section on methods for collecting data to determine requirements (questions, follow-up questions, critically analysing sources) — link to Data Collection page
 - [ ] Add a worked example / template for an SAT analysis document (requirements, constraints and scope for an infographic or dynamic data visualisation)
 - [ ] Add Learning Resources and topic questions
 - [ ] Decide whether to add Analysis to the site navigation in `_config.yml` (currently only linked from the home page)

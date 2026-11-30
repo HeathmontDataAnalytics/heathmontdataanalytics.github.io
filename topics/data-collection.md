@@ -247,6 +247,8 @@ Information found through an online search must be **critically evaluated** befo
 - **Currency**: When was it published or last updated? Is it recent enough for your question?
 - **Purpose**: Why was it published? Is it trying to sell something or persuade you?
 - **Relevance**: Does it actually help answer your research question?
+- **Method**: How was the data collected? Reputable sources explain their methods.
+- **Original source**: Is this where the data came from? Where possible, go back to the organisation that collected the data rather than a news article that reports it.
 
 Whenever you use secondary data, you must reference it using APA. See the [Legal and Ethical Considerations](/topics/legal-ethical.md) page.
 
@@ -304,7 +306,8 @@ The process is:
 2. Create a list of codes (categories) that cover the main ideas. Include an *Other* code for responses that don't fit.
 3. Go through each response and assign it a code. Some responses may need more than one code.
 4. Count how many responses were assigned each code. The counts can now be visualised.
-5. Record your codes and what each means (a coding key) so that the coding is consistent and can be checked by someone else.
+5. Review the codes. If lots of responses end up in *Other*, you may need to add or refine a code.
+6. Record your codes and what each means (a coding key) so that the coding is consistent and can be checked by someone else.
 
 **Example:** A survey asked *"What is the main reason you stay up late on school nights?"*
 
@@ -320,6 +323,16 @@ The process is:
 The coded data can now be summarised (e.g. Homework: 2, Phone / social media: 2, Work: 1, Gaming: 1, Other: 1) and shown as a bar chart. In a spreadsheet, you might add a *Code* column next to the responses and use `COUNTIF` to total each code.
 
 Coding can also turn categories into numbers, e.g. *Strongly disagree* = 1 through to *Strongly agree* = 5, so that an average can be calculated.
+
+### Identifying Trends, Relationships and Patterns
+
+Once data is in a suitable form, it can be analysed to find:
+
+- **Trends**: a general direction of change over time (e.g. house prices increasing each year).
+- **Relationships**: a connection between two variables (e.g. students who sleep more tend to have higher test scores).
+- **Patterns**: repeated or regular features in the data (e.g. visitor numbers peaking every school holiday).
+
+These findings are what your visualisation should communicate to its audience.
 
 ## Characteristics of Data Integrity
 
