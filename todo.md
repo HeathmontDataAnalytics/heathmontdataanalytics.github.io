@@ -20,15 +20,14 @@ Unfinished pages and sections, roughly ordered from least to most complete.
 
 ### Data Collection Methods (`topics/data-collection.md`)
 
-- [ ] Add topic image ("Data Collection in the Study Design" section done)
-- [ ] Expand "Observations" (only one sentence) and add other methods if relevant (e.g. sensors, experiments)
-- [ ] Add advantages/disadvantages of each primary method
-- [ ] Add Learning Resources and topic questions
-- [ ] Add content on characteristics of data integrity (accuracy, authenticity, correctness, reasonableness, relevance, timeliness) — no page explains these yet
-- [ ] Add content on quantitative vs qualitative data and coding of qualitative data
-- [ ] Add content on managing data: archiving, backups (full, incremental, differential), disposal
-- [ ] Add content on online searches as a secondary data method
-- [ ] Add content on end-to-end data integrity checking and proofreading (Unit 4 Outcome 1)
+- [x] Expand "Observations" (only one sentence) and add other methods if relevant (e.g. sensors, experiments)
+- [x] Add advantages/disadvantages of each primary method
+- [x] Add Learning Resources and topic questions
+- [x] Add content on characteristics of data integrity (accuracy, authenticity, correctness, reasonableness, relevance, timeliness) — no page explains these yet
+- [x] Add content on quantitative vs qualitative data and coding of qualitative data
+- [x] Add content on managing data: archiving, backups (full, incremental, differential), disposal
+- [x] Add content on online searches as a secondary data method
+- [x] Add content on end-to-end data integrity checking and proofreading (Unit 4 Outcome 1)
 
 ### Analysis (`topics/analysis.md`)
 
