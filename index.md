@@ -32,26 +32,27 @@ Explore the **Course Planner** below, dive into the **Topic Pages** for detailed
 
 ### Unit 3: Data Analytics (18 weeks)
 
-#### Term 1 - 10 weeks
+#### Term 1 - 8 weeks
 
-| **Week** | **Focus**                                               | **Theory**                                               | **Practical**                                                    | **SAC/SAT Task**                                     |
-|----------|--------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------|
-| Step Up  | [Databases](topics/databases.md)                         | Introduction to Data Analytics & SAT Overview             | Introduction to databases, SQL basics (SELECT, FROM, WHERE)       |                                                   |
-| 1        | [Databases](topics/databases.md), [Machine Learning and AI](topics/machine-learning.md)| Data types and accessing large repositories. Emerging trends in Data Analytics using artificial intelligence. Meaningful names for database elements.  | Practice querying with SQL and gathering data from databases      |                                                      |
-| 2        | [Databases](topics/databases.md), [Legal and Ethical](topics/legal-ethical.md) | Data integrity, accuracy, and quality. Data dictionaries. Primary key to foreign key relationships                     | Further SQL querying (JOINs, aggregations), focus on data integrity. Intro to APA Referencing |                          |
-| 3        | [Databases](topics/databases.md)                         | Database relationships and management                     | Creating relational databases from large repository, using primary/foreign keys. Exporting to `.csv` or `.xlsx`      |  **Practice SAC Task** (Database). Extract and reference data from a large repository. Query data using SQL. |
-| 4        | [Spreadsheets](topics/spreadsheets.md)                  | Spreadsheet design tools. Data cleansing and data manipulation |  Spreadsheet skills: formulas, lookups, pivot tables     |   |
-| 5        | [Spreadsheets](topics/spreadsheets.md)                  | Descriptive statistics overview: descriptive, correlation, shape, skew | Perform statistical analysis with spreadsheets                    |     **Practice SAC Task** (Spreadsheets)  Use Spreadsheet functions to manipulate data. Statistically analyse data in spreadsheets. |
-| 6        | [Visualisations](topics/visualisations.md)              | Visualisation principles                                  | Introduction to data visualisation, basic tools for visualisation |    |
-| 7        | [Visualisations](topics/visualisations.md)              | Visual storytelling and infographics  | Create data visualisations and infographics using data sets                            | **Practice SAC Task** (Visualisations) Develop data visualisations to match solution requirements and designs  |
-| 8       | SAC     | SAC                         |        | **SAC Starts**  |
-| 9        | SAC, [Research Questions](topics/research-questions.md)     | SAC                             | Finish SAC. Investigate research questions for SAT  | **SAC Finishes**    |
+| **Week** | **Focus** | **Theory** | **Practical** | **SAC/SAT Task** |
+| --- | --- | --- | --- | --- |
+| Step Up | [Databases](topics/databases.md) | Introduction to Data Analytics| Introduction to databases, SQL basics (SELECT, FROM, WHERE) | |
+| 1 | [Databases](topics/databases.md), [Machine Learning and AI](topics/machine-learning.md) | Data types and accessing large repositories. Emerging trends in Data Analytics using artificial intelligence. Meaningful names for database elements. | Practice querying with SQL and gathering data from databases | |
+| 2 | [Databases](topics/databases.md), [Legal and Ethical](topics/legal-ethical.md) | Data integrity, accuracy, and quality. Data dictionaries. Primary key to foreign key relationships | Further SQL querying (JOINs, aggregations), focus on data integrity. Intro to APA Referencing | |
+| 3 | [Databases](topics/databases.md) | Database relationships and management | Creating relational databases from large repository, using primary/foreign keys. Exporting to `.csv` or `.xlsx` | **Practice SAC Task** (Database). Extract and reference data from a large repository. Query data using SQL. |
+| 4        | [Spreadsheets](topics/spreadsheets.md)                  | Spreadsheet design tools. Data cleansing and data manipulation |  Spreadsheet skills: formulas, lookups, pivot tables     | **SAC Part 1** (Database). Extract and reference data from a large repository. Query data using SQL  |
+| 5        | [Spreadsheets](topics/spreadsheets.md)                  | Descriptive statistics overview: descriptive, correlation, shape, skew | Perform statistical analysis with spreadsheets   | **Practice SAC Task** (Spreadsheets)  Use Spreadsheet functions to manipulate data. Statistically analyse data in spreadsheets.    |
+| 6        | [Visualisations](topics/visualisations.md)              | Visualisation principles                                  | Introduction to data visualisation, basic tools for visualisation | **SAC Part 2 (Spreadsheets)**. Use Spreadsheet functions to manipulate data. Statistically analyse data in spreadsheets. |
+| 7        | [Visualisations](topics/visualisations.md)              | Visual storytelling and infographics | Create data visualisations and infographics using data sets  |  |
+| 8       | [Visualisations](topics/visualisations.md)     | Incorporating interactivity into  |        |  |
+
+
+#### Term 2 - 11 weeks (Unit 3 Week 9 - Unit 4 Week 2)
+
+| **Week** | **Focus** | **Theory** | **Practical** | **SAC/SAT Task** |
+| --- | --- | --- | --- | --- |
+| 9        | SAC, [Research Questions](topics/research-questions.md)     | SAC                             | Investigate research questions for SAT  | **SAC Finishes**    |
 | 10       | [Research Questions](topics/research-questions.md), [Visualisations](topics/visualisations.md)  | Selecting and refining our research question. Identifying relevant data sources.  | Refine visualisations and prepare SAT designs                     | Start **Outcome 2 SAT** (Data Analysis & Design)     |
-
-#### Term 2 - 11 weeks (Unit 3 Week 11 - Unit 4 Week 2)
-
-| **Week** | **Focus**                                               | **Theory**                                               | **Practical**                                                    | **SAC/SAT Task**                                     |
-|----------|--------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------|
 | 11       | [Project Management](topics/project-management.md)       | Project management strategies                             | Update SAT project plans and monitor progress                     | Continue [SAT](assessments/sat.md)   work                                    |
 | 12       | [Visualisations](topics/visualisations.md)              | Storytelling with data and audience targeting             | Focus on creating audience-specific visualisations                | Continue [SAT](assessments/sat.md)  work                                    |
 | 13       | [Visualisations](topics/visualisations.md)              | Validation and testing of visualisations                  | Test and refine visualisations                                    | Continue [SAT](assessments/sat.md)  work                                    |
@@ -67,15 +68,15 @@ Explore the **Course Planner** below, dive into the **Topic Pages** for detailed
 
 #### Term 2 (continued) - Unit 4 Weeks 1-2
 
-| **Week** | **Focus**                                               | **Theory**                                               | **Practical**                                                    | **SAC/SAT Task**                                     |
-|----------|--------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------|
+| **Week** | **Focus** | **Theory** | **Practical** | **SAC/SAT Task** |
+| --- | --- | --- | --- | --- |
 | 1        | [SAT](assessments/sat.md)                               | Recap Unit 3 SAT and Outcome 1 planning                   | Begin implementing dynamic visualisations                        | Start **Outcome 1 SAT** (Data Visualisations)        |
 | 2        | [Visualisations](topics/visualisations.md)              | Dynamic data visualisations and their applications        | Create wireframes for dynamic visualisations                      | Continue SAT work                                    |
 
 #### Term 3 - 9 weeks
 
-| **Week** | **Focus**                                               | **Theory**                                               | **Practical**                                                    | **SAC/SAT Task**                                     |
-|----------|--------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------|
+| **Week** | **Focus** | **Theory** | **Practical** | **SAC/SAT Task** |
+| --- | --- | --- | --- | --- |
 | 3        | [Spreadsheets](topics/spreadsheets.md)                  | Statistical analysis refinement techniques                | Analyze data and refine visualisations                            | Continue SAT work                                    |
 | 4        | [Visualisations](topics/visualisations.md)              | Infographic design principles                             | Develop interactive elements in visualisations                    | Continue SAT work                                    |
 | 5        | [Visualisations](topics/visualisations.md)              | Testing and evaluation strategies for visualisations      | Test visualisations and ensure usability                          | Continue SAT work                                    |

@@ -169,23 +169,29 @@ Points to consider:
 - **Threat type:** deliberate, external attack (made possible by compromised credentials).
 - **Vulnerability:** reports indicated that multi-factor authentication was not required on the access point the attackers used.
 - **CIA:** a major failure of **confidentiality**.
-- **Consequences:** severe reputational damage, significant remediation and legal costs, and a lawsuit brought by the Australian Information Commissioner in 2024 alleging breaches of the Privacy Act (APP 11).
+- **Consequences:** severe reputational damage, significant remediation and legal costs, and civil penalty proceedings brought by the Australian Information Commissioner in the Federal Court in June 2024. The Commissioner alleges one contravention of the Privacy Act for each of the 9.7 million people affected, and alleges that Medibank failed to take reasonable steps to protect their personal information (APP 11). The case is still before the court, so check for updates.
 
 Further reading:
 
 - [Privacy watchdog sues Medibank over cyber hack - Sydney Morning Herald](https://www.smh.com.au/technology/privacy-watchdog-sues-medibank-over-cyber-hack-20240605-p5jjc6.html)
+- [OAIC takes civil penalty action against Medibank - Office of the Australian Information Commissioner](https://www.oaic.gov.au/news/media-centre/oaic-takes-civil-penalty-action-against-medibank)
 - See also the case studies on the [Legal and Ethical Considerations](/topics/legal-ethical.md) page.
 
 ### Optus (2022)
 
-In September 2022, an attacker accessed the personal details of around 9.8 million current and former Optus customers, including names, dates of birth, addresses and, for many, driver's licence and passport numbers. The breach was linked to an internet-facing interface that did not require authentication.
+In September 2022, an attacker accessed the personal details of around 9.5 million current and former Optus customers (early reports said up to 9.8 million). The data included names, dates of birth, addresses and contact details. For about 2.1 million people it also included identity document numbers, such as driver's licence and passport numbers. The attacker got in through an internet-facing application programming interface (API) that did not require authentication.
 
 Points to consider:
 
 - **Threat type:** deliberate, external attack.
 - **Vulnerability:** a publicly accessible system that should have been protected by access controls.
 - **CIA:** a failure of **confidentiality**, with a high risk of identity theft for customers.
-- **Consequences:** customers needed to replace identity documents, Optus faced regulatory investigations and legal action, and public concern led to changes in how long organisations can keep identity documents.
+- **Consequences:** many customers needed to replace identity documents. Optus faced regulatory investigations, and both the Australian Communications and Media Authority (ACMA) and the Australian Information Commissioner took it to the Federal Court. In August 2025 the Commissioner filed civil penalty proceedings alleging that Optus failed to adequately protect the personal information of around 9.5 million Australians between October 2019 and September 2022. The case is still before the court, so check for updates.
+
+Further reading:
+
+- [Optus data breach - Queensland Government cyber security case study](https://www.qld.gov.au/community/your-home-community/cyber-security/cyber-security-for-queenslanders/case-studies/optus-data-breach)
+- [Australian Information Commissioner takes civil penalty action against Optus - Office of the Australian Information Commissioner](https://www.oaic.gov.au/news/media-centre/australian-information-commissioner-takes-civil-penalty-action-against-optus)
 
 ## Key Concepts
 

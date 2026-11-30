@@ -15,6 +15,11 @@ Understanding databases is crucial for managing and analyzing data. This section
 - [Characteristics of Data Integrity](https://mrmatho.github.io/da-slides/data-integrity)
 - [SAT Database Work](https://mrmatho.github.io/da-slides/sat-database-work)
 
+## SQL Practice Activities
+
+- [The Port Wren Records](https://mrmatho.github.io/tools/sql-port-wren.html)
+- [The Best and Fairest](https://mrmatho.github.io/tools/sql-best-and-fairest.html) 
+
 ## Main Concepts
 
 - **Relational Database Management**: Understanding tables, primary keys, and foreign keys.
@@ -109,6 +114,7 @@ The information about design tools covers both spreadsheets and databases, so th
 - [W3Schools SQL Tutorial](https://www.w3schools.com/sql/)
 - [SQL Commands Cheat Sheet](https://www.sqltutorial.org/sql-cheat-sheet/)
 - [Duck DB Shell Interface](https://shell.duckdb.org/)
+- [Shoveler DuckDB Desktop Application](https://github.com/mrmatho/shoveler/releases)
 
 ## Relational Database Management
 
